@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+streamlit
+requests
+google-generativeai
+python-multipart
+python-dotenv
+httpx
+websockets
+
